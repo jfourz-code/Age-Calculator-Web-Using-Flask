@@ -1,0 +1,100 @@
+.container {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: -20px;
+}
+
+.text-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 10px;
+}
+
+.text-judul {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.text-container-kedua {
+  margin-top: -15px;
+}
+
+.text-cek-usia {
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.form-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+.form-container input[type="number"] {
+  padding: 5px 5px;
+  margin-bottom: 15px;
+  margin-top: 5px;
+  font-size: 15px;
+}
+
+.form-container button {
+  margin-top: -5px;
+  background-color: rgb(10, 62, 233);
+  border-radius: 10px;
+  font-size: 15px;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+}
+
+.text-akhir-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  margin-top: -5px;
+}
+
+.text-hasil {
+  font-weight: bold;
+}
+
+.text-tahun-lahir {
+  margin-top: -15px;
+}
+
+.usia-sekarang {
+  margin-top: -15px;
+}
+
+.ai-text {
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+  text-align: center;
+  flex-direction: column;
+}
+
+.text-fakta {
+  margin-top: 40px;
+}
+
+.ai-output {
+  margin-top: -3px;
+  font-size: 10px;
+}
+
+.line {
+  width: 100%;
+  height: 1px;
+  margin: -30px 0;
+  border-bottom: 10px;
+  background-color: black;
+}
